@@ -7,7 +7,7 @@
 
 ---
 
-### 🌐 Core Skills
+### Skills
 
 #### Languages:
 <p align="left">
