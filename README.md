@@ -6,10 +6,8 @@ I'm a student who enjoys building small systems, messing around with code, and f
 
 #### Languages & Scripting:
 <p align="left">
-  <img src="https://skillicons.dev/icons?i=py,js,html,css,lua,mysql&theme=dark" alt="Languages" />
+  <img src="https://skillicons.dev/icons?i=lua,py,mysql,js,html,css,bath&theme=dark" alt="Languages" />
   <br />
-  <img src="https://img.shields.io/badge/SQL-0d1117?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
-  <img src="https://img.shields.io/badge/Batch-0d1117?style=for-the-badge&logo=windows-terminal&logoColor=white" alt="Batch" />
 </p>
 
 #### Tools & Environment:
