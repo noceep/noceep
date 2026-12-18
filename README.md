@@ -1,5 +1,3 @@
-I'm a student who enjoys messing around and going anything and everything
----
 
 ### Skills
 
@@ -24,11 +22,6 @@ I'm a student who enjoys messing around and going anything and everything
 ### Into
 - Cybersecurity, reverse engineering, and problem-solving
 
----
-
-#### *Life isn't about finding yourself. Life is about creating yourself.*
-
----
 
 ### Stats
 <p align="left">
