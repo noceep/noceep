@@ -1,4 +1,3 @@
-
 I'm a student who enjoys messing around and going anything and everything
 ---
 
@@ -14,8 +13,7 @@ I'm a student who enjoys messing around and going anything and everything
 <p align="left">
   <img src="https://skillicons.dev/icons?i=github,vscode,docker&theme=dark" alt="Tools" />
   <br />
-  <img src="https://img.shields.io/badge/Roblox_Studio-0d1117?style=for-the-badge&logo=robloxstudio&logoColor=white" alt="Roblox Studio" />
-  <img src="https://img.shields.io/badge/Wireshark-0d1117?style=for-the-badge&logo=wireshark&logoColor=1679A7" alt="Wireshark" />
+  <img src="https://img.shields.io/badge/Ghidra-0d1117?style=for-the-badge&logo=nsa&logoColor=white" alt="Ghidra" />
 </p>
 
 ---
