@@ -1,5 +1,5 @@
 
-I'm a student who enjoys building small systems, messing around with code, and figuring out how things actually work under the hood.
+I'm a student who enjoys messing around and going anything and everything
 ---
 
 ### Skills
