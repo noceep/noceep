@@ -18,6 +18,7 @@
 
 ### Currently Working On
 - Getting better at **Python, Bash & Web Exploitation**
+- Side project : [**Nothyia**](https://github.com/noceep/Nothyia)
 
 ### Into
 - Cybersecurity, reverse engineering, and problem-solving
